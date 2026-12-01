@@ -38,7 +38,7 @@
 
 - 💼 **LinkedIn:** https://www.linkedin.com/in/juannsaenzz/
 - 🌐 **Web:** https://vexasystems.com.ar
-- ✉️ **Email:** tu-email@gmail.com
+- ✉️ **Email:** juannsaenzz17@gmail.com
 
 <!--
 **juannsaenzz/juannsaenzz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
